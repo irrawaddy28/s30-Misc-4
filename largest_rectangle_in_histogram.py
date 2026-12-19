@@ -184,7 +184,7 @@ def largestRectangleArea_Stack2(heights: List[int]) -> int:
     N = len(heights)
 
     max_area = 0
-    stack = [-1, 0]
+    stack = [-1, 0] # push the sentinel (-1) and the 0th index (1st bar)
     peek = -1
     for i in range(1, N):
         this = heights[i] # current height
